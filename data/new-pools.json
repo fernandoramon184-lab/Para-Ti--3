@@ -1,207 +1,207 @@
 {
-  "updated_at": "2026-12-10T18:58:04.198512+00:00",
+  "updated_at": "2026-12-11T09:44:07.997248+00:00",
   "network": "Base",
   "count": 20,
   "pools": [
     {
-      "name": "Goonman / ETH 0.5%",
-      "address": "0x14245341c55c76484193449057944d75363a91ef2b9a8a8ec5e50ca8cec992a8",
-      "created_at": "2026-12-10T18:54:52Z",
-      "price_usd": "0.0000720890659848702",
-      "liquidity_usd": "15497.017",
-      "volume_24h_usd": "5109.7034621827",
-      "price_change_24h": "156.933",
-      "url": "https://www.geckoterminal.com/base/pools/0x14245341c55c76484193449057944d75363a91ef2b9a8a8ec5e50ca8cec992a8"
+      "name": "Punch / ETH 0.5%",
+      "address": "0x1f5a9168d78c248c4625c10203aeb44d8d45573fd014d5606ebab80a581857bf",
+      "created_at": "2026-12-11T09:42:11Z",
+      "price_usd": "0.0000533380925956461",
+      "liquidity_usd": "13549.8002",
+      "volume_24h_usd": "6077.5023742128",
+      "price_change_24h": "90.409",
+      "url": "https://www.geckoterminal.com/base/pools/0x1f5a9168d78c248c4625c10203aeb44d8d45573fd014d5606ebab80a581857bf"
     },
     {
-      "name": "Goonman / ETH",
-      "address": "0xdd91a7bea0748a57d9c6f9ae7adc80deb554a8d77ca02dc6d75f0e20e6e7cb8b",
-      "created_at": "2026-12-10T18:54:49Z",
-      "price_usd": "0.0000000000148261278587263",
-      "liquidity_usd": "0.01455845405",
-      "volume_24h_usd": "0.01467786657",
+      "name": "Punch / ETH",
+      "address": "0xdc1dd59f0aa4c6ea3ba4241b8cf9dfbecf71cf9c37004c12eb1dd757d7a4544e",
+      "created_at": "2026-12-11T09:42:08Z",
+      "price_usd": "0.0000000000146267795153544",
+      "liquidity_usd": "0.0143666572202595",
+      "volume_24h_usd": "0.01448051171",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xdd91a7bea0748a57d9c6f9ae7adc80deb554a8d77ca02dc6d75f0e20e6e7cb8b"
+      "url": "https://www.geckoterminal.com/base/pools/0xdc1dd59f0aa4c6ea3ba4241b8cf9dfbecf71cf9c37004c12eb1dd757d7a4544e"
     },
     {
-      "name": "ERC20 / WETH",
-      "address": "0x4304908c42731d7bedc08ed0dba6e1fdb12497558afb3cdda8835edee07b411e",
-      "created_at": "2026-12-10T18:52:49Z",
-      "price_usd": "0.00000087825",
-      "liquidity_usd": "1756.128",
-      "volume_24h_usd": "439.125",
+      "name": "KNHD / WETH",
+      "address": "0xe1a4bb3317c1d5203ffdaa2b078bd1b91318ad383b3371496962de3b18e2a891",
+      "created_at": "2026-12-11T09:42:03Z",
+      "price_usd": "0.0000000254256168732097",
+      "liquidity_usd": "2542.56",
+      "volume_24h_usd": "0.9590210479",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x4304908c42731d7bedc08ed0dba6e1fdb12497558afb3cdda8835edee07b411e"
+      "url": "https://www.geckoterminal.com/base/pools/0xe1a4bb3317c1d5203ffdaa2b078bd1b91318ad383b3371496962de3b18e2a891"
     },
     {
-      "name": "Quantum Resistant Ledger / WETH",
-      "address": "0x91c951f4f5d84eacc755941451de9586bbc9fd2aa672802ce9b4008426d5e0ff",
-      "created_at": "2026-12-10T18:52:48Z",
-      "price_usd": "0.0000005855",
-      "liquidity_usd": "1170.752",
-      "volume_24h_usd": "292.75",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x91c951f4f5d84eacc755941451de9586bbc9fd2aa672802ce9b4008426d5e0ff"
+      "name": "Punch / ETH 0.5%",
+      "address": "0x31acd87a36218aaa00fcbff83f4bc392511ba28c1a7a354e85b7788d7b9c6b2f",
+      "created_at": "2026-12-11T09:41:37Z",
+      "price_usd": "0.0000587318592118526",
+      "liquidity_usd": "11630.0863",
+      "volume_24h_usd": "10353.3510118576",
+      "price_change_24h": "232.45",
+      "url": "https://www.geckoterminal.com/base/pools/0x31acd87a36218aaa00fcbff83f4bc392511ba28c1a7a354e85b7788d7b9c6b2f"
     },
     {
-      "name": "UBF / WETH",
-      "address": "0x22300398cae1db76d8fd708f757baee1b6a9963172fdfac45f34c0709db14004",
-      "created_at": "2026-12-10T18:52:37Z",
-      "price_usd": "0.000000585376",
+      "name": "Punch / ETH 0.5%",
+      "address": "0xe1d4c986112e1401bd9d93e9d08d29413f721f62520a203837a5036a9d2d037f",
+      "created_at": "2026-12-11T09:41:33Z",
+      "price_usd": "0.0000267609962054818",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "292.688",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x22300398cae1db76d8fd708f757baee1b6a9963172fdfac45f34c0709db14004"
+      "volume_24h_usd": "179.5665604348",
+      "price_change_24h": "5.018",
+      "url": "https://www.geckoterminal.com/base/pools/0xe1d4c986112e1401bd9d93e9d08d29413f721f62520a203837a5036a9d2d037f"
     },
     {
-      "name": "TRC20 / WETH",
-      "address": "0x03ebff47e09dc42aaacbb28328e636d836098f4f6aade4096e312d525c1b50d5",
-      "created_at": "2026-12-10T18:52:36Z",
-      "price_usd": "0.000000585968",
+      "name": "Punch / ETH",
+      "address": "0x50c5ca6e7b9441d67271433cc65558d2b64b375d551367e4d3c2cb39075eadbe",
+      "created_at": "2026-12-11T09:41:30Z",
+      "price_usd": "0.0000000000146199927577294",
+      "liquidity_usd": "0.0000289475856226917",
+      "volume_24h_usd": "0.01447379282",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x50c5ca6e7b9441d67271433cc65558d2b64b375d551367e4d3c2cb39075eadbe"
+    },
+    {
+      "name": "ANTS / WETH",
+      "address": "0x2deb8076392304e360e968f0b9104eed734e5743",
+      "created_at": "2026-12-11T09:41:01Z",
+      "price_usd": "0.000000000556739479025747",
+      "liquidity_usd": "0.00578015179944984",
+      "volume_24h_usd": "1143.6349547141",
+      "price_change_24h": "-99.995",
+      "url": "https://www.geckoterminal.com/base/pools/0x2deb8076392304e360e968f0b9104eed734e5743"
+    },
+    {
+      "name": "NBR / ZORA",
+      "address": "0x7d183ab652d8356146cc980cc766a36b530933163b5f5dbc2f135d630a75c456",
+      "created_at": "2026-12-11T09:39:50Z",
+      "price_usd": "0.000128498175899972",
+      "liquidity_usd": "127212.7661",
+      "volume_24h_usd": "24.9725672045",
+      "price_change_24h": "1.468",
+      "url": "https://www.geckoterminal.com/base/pools/0x7d183ab652d8356146cc980cc766a36b530933163b5f5dbc2f135d630a75c456"
+    },
+    {
+      "name": "パンチ / ETH 0.5%",
+      "address": "0x7823b9c2f7a914d60402c10603c1d7622edb6e9d42ea8fa227f61c46fa978098",
+      "created_at": "2026-12-11T09:37:51Z",
+      "price_usd": "0.0000973610287295444",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "292.984",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x03ebff47e09dc42aaacbb28328e636d836098f4f6aade4096e312d525c1b50d5"
+      "volume_24h_usd": "23370.132497509",
+      "price_change_24h": "434.456",
+      "url": "https://www.geckoterminal.com/base/pools/0x7823b9c2f7a914d60402c10603c1d7622edb6e9d42ea8fa227f61c46fa978098"
     },
     {
-      "name": "PROJECT VIDA / WETH",
-      "address": "0xf6ed0c2858e8ac45a69a22c73d9f07021c88319546dd5eca9719a8bc60315a05",
-      "created_at": "2026-12-10T18:52:36Z",
-      "price_usd": "0.0743763433719392",
-      "liquidity_usd": "111514368.7585",
-      "volume_24h_usd": "44220.4258",
-      "price_change_24h": "12702947.544",
-      "url": "https://www.geckoterminal.com/base/pools/0xf6ed0c2858e8ac45a69a22c73d9f07021c88319546dd5eca9719a8bc60315a05"
-    },
-    {
-      "name": "USIO / WETH",
-      "address": "0xf9d0c023165d0c1250fd035daa3ac8b518805e819069b863bf722262372f62e2",
-      "created_at": "2026-12-10T18:52:36Z",
-      "price_usd": "0.000000292984",
-      "liquidity_usd": null,
-      "volume_24h_usd": "146.492",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xf9d0c023165d0c1250fd035daa3ac8b518805e819069b863bf722262372f62e2"
-    },
-    {
-      "name": "UNITED GOLD RESERVE / WETH",
-      "address": "0xb52fd3bcd209aae1c7a036f091644e326b5596adeb6f2b9cdd3d4dbe670ec6ff",
-      "created_at": "2026-12-10T18:52:36Z",
-      "price_usd": "0.0795837771402253",
-      "liquidity_usd": "119350676.3677",
-      "volume_24h_usd": "351762.4484",
-      "price_change_24h": "13592346.992",
-      "url": "https://www.geckoterminal.com/base/pools/0xb52fd3bcd209aae1c7a036f091644e326b5596adeb6f2b9cdd3d4dbe670ec6ff"
-    },
-    {
-      "name": "TRC20 / WETH",
-      "address": "0x0c431a3bbdda99092b03fa8bcc16d2923824b90d08c31cfce01a6b8683278ef6",
-      "created_at": "2026-12-10T18:52:35Z",
-      "price_usd": "0.000000878064",
+      "name": "Punch / ETH 0.5%",
+      "address": "0x3431935e4013ff140fe33544e02fb77f994d2d0eb9e2937c734de25634f2f05d",
+      "created_at": "2026-12-11T09:37:46Z",
+      "price_usd": "0.0000989408897471218",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "439.032",
+      "volume_24h_usd": "25903.0115353691",
+      "price_change_24h": "288.218",
+      "url": "https://www.geckoterminal.com/base/pools/0x3431935e4013ff140fe33544e02fb77f994d2d0eb9e2937c734de25634f2f05d"
+    },
+    {
+      "name": "Punch / ETH",
+      "address": "0x9e597eb0552f55aa77f1a6ddfde86e7cce3a69f3c8aed0bab6b009707918dad5",
+      "created_at": "2026-12-11T09:37:44Z",
+      "price_usd": "0.0000000000146220186555279",
+      "liquidity_usd": "0.01435999208",
+      "volume_24h_usd": "0.01447579845",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x0c431a3bbdda99092b03fa8bcc16d2923824b90d08c31cfce01a6b8683278ef6"
+      "url": "https://www.geckoterminal.com/base/pools/0x9e597eb0552f55aa77f1a6ddfde86e7cce3a69f3c8aed0bab6b009707918dad5"
     },
     {
-      "name": "Digital Oil Fund / WETH",
-      "address": "0x5b6d4d641d41fe4efd8f9bd7344432baff7731b9dfb4d90367e14eb33ecd877d",
-      "created_at": "2026-12-10T18:52:35Z",
-      "price_usd": "0.0839130845497607",
-      "liquidity_usd": "125869919.5503",
-      "volume_24h_usd": "146701.0258",
-      "price_change_24h": "14331767.558",
-      "url": "https://www.geckoterminal.com/base/pools/0x5b6d4d641d41fe4efd8f9bd7344432baff7731b9dfb4d90367e14eb33ecd877d"
-    },
-    {
-      "name": "AU79 / WETH",
-      "address": "0xe6054ab9192a4097465cad87e150851a1328a95344732b6f03557685a6d31834",
-      "created_at": "2026-12-10T18:52:35Z",
-      "price_usd": "0.000738631781366277",
-      "liquidity_usd": "739060.673454809",
-      "volume_24h_usd": "351621.963",
-      "price_change_24h": "126080.742",
-      "url": "https://www.geckoterminal.com/base/pools/0xe6054ab9192a4097465cad87e150851a1328a95344732b6f03557685a6d31834"
-    },
-    {
-      "name": "American Crypto Reserv e / WETH",
-      "address": "0xcbd728df7624e32037555f675d7f07c79437158f1e4e949d9cb0735a556bff97",
-      "created_at": "2026-12-10T18:52:34Z",
-      "price_usd": "0.000000292952",
-      "liquidity_usd": null,
-      "volume_24h_usd": "146.476",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xcbd728df7624e32037555f675d7f07c79437158f1e4e949d9cb0735a556bff97"
-    },
-    {
-      "name": "USAR / WETH",
-      "address": "0x9aacff43a0316bb2da19c79045eb24560cc45f0ef63b16bf7666e6fa9faacc63",
-      "created_at": "2026-12-10T18:52:34Z",
-      "price_usd": "0.000000292866",
-      "liquidity_usd": "585.904",
-      "volume_24h_usd": "146.433",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x9aacff43a0316bb2da19c79045eb24560cc45f0ef63b16bf7666e6fa9faacc63"
-    },
-    {
-      "name": "VIDA / WETH",
-      "address": "0x98fbe34266af5b700c782fde330390d76a3d3030ca3b7b9ac5bd952194f3d922",
-      "created_at": "2026-12-10T18:52:34Z",
-      "price_usd": "0.000000439299",
-      "liquidity_usd": "878.856",
-      "volume_24h_usd": "219.6495",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x98fbe34266af5b700c782fde330390d76a3d3030ca3b7b9ac5bd952194f3d922"
-    },
-    {
-      "name": "National Oil Fund / WETH",
-      "address": "0xb3399ad2bc6a0433da5a9e2514b229c7fe208c4914a240cc0a8b58385e5c5c9a",
-      "created_at": "2026-12-10T18:52:33Z",
-      "price_usd": "0.0347324734943123",
-      "liquidity_usd": null,
-      "volume_24h_usd": "117278.9514",
-      "price_change_24h": "11855928.801",
-      "url": "https://www.geckoterminal.com/base/pools/0xb3399ad2bc6a0433da5a9e2514b229c7fe208c4914a240cc0a8b58385e5c5c9a"
-    },
-    {
-      "name": "United Bitcoin Fund / WETH",
-      "address": "0x09151a502cdb5c7f0f0a2c6a148a2bfdd4492a5c1c0a63888fd829dacae2d9f2",
-      "created_at": "2026-12-10T18:52:32Z",
-      "price_usd": "0.000000585904",
+      "name": "パンチ / ETH 0.5%",
+      "address": "0x4fc869aae7a484489b9868e36883ba5d0d6a6609fc7b5f4ea09c1d72eb01c878",
+      "created_at": "2026-12-11T09:35:17Z",
+      "price_usd": "0.0000617335672146876",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "292.952",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x09151a502cdb5c7f0f0a2c6a148a2bfdd4492a5c1c0a63888fd829dacae2d9f2"
+      "volume_24h_usd": "12326.2352592969",
+      "price_change_24h": "238.875",
+      "url": "https://www.geckoterminal.com/base/pools/0x4fc869aae7a484489b9868e36883ba5d0d6a6609fc7b5f4ea09c1d72eb01c878"
     },
     {
-      "name": "United States Oil Ventures / WETH",
-      "address": "0x3a9a44123e7da2747ffc915a235860d9917d09b97c0cb370f59aa9f847f35b3c",
-      "created_at": "2026-12-10T18:52:32Z",
-      "price_usd": "0.000000585904",
+      "name": "Punch / ETH 0.5%",
+      "address": "0x514077e7a786cc1269051e2076d79f45ca1a54c91ca2c3aad03fa40f4eefc49b",
+      "created_at": "2026-12-11T09:35:07Z",
+      "price_usd": "0.0000718800110785196",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "292.952",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x3a9a44123e7da2747ffc915a235860d9917d09b97c0cb370f59aa9f847f35b3c"
+      "volume_24h_usd": "13702.4553116489",
+      "price_change_24h": "182.94",
+      "url": "https://www.geckoterminal.com/base/pools/0x514077e7a786cc1269051e2076d79f45ca1a54c91ca2c3aad03fa40f4eefc49b"
     },
     {
-      "name": "NOF / WETH",
-      "address": "0x142967465338e0fb5b6ff8cdc2576914b677568305da4a5d9d01f9323046abb3",
-      "created_at": "2026-12-10T18:52:32Z",
-      "price_usd": "0.000000292952",
+      "name": "Punch / ETH",
+      "address": "0x3a00a40573f5ba508f2451a04840eda857d22d614bc9260b3db22d1922208f9c",
+      "created_at": "2026-12-11T09:35:04Z",
+      "price_usd": "0.0000000000146223225401977",
+      "liquidity_usd": "0.0143696416108245",
+      "volume_24h_usd": "0.0144760993",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x3a00a40573f5ba508f2451a04840eda857d22d614bc9260b3db22d1922208f9c"
+    },
+    {
+      "name": "LIQUIDBGT / WETH",
+      "address": "0x7522c87fcd1cde5687eaca95af30ba0ff96d7463",
+      "created_at": "2026-12-11T09:34:54Z",
+      "price_usd": "0.000000000092574578727674",
+      "liquidity_usd": "0.0000186154956",
+      "volume_24h_usd": "799.6963916485",
+      "price_change_24h": "-99.988",
+      "url": "https://www.geckoterminal.com/base/pools/0x7522c87fcd1cde5687eaca95af30ba0ff96d7463"
+    },
+    {
+      "name": "xdp / USDC 0.004%",
+      "address": "0xe1d9b476afcca7dcb517319200fb7727f480b5a7058da87ac5831a4e77430831",
+      "created_at": "2026-12-11T09:34:15Z",
+      "price_usd": "0.012263877145175",
+      "liquidity_usd": "3173.5226",
+      "volume_24h_usd": "255181.781119026",
+      "price_change_24h": "0.054",
+      "url": "https://www.geckoterminal.com/base/pools/0xe1d9b476afcca7dcb517319200fb7727f480b5a7058da87ac5831a4e77430831"
+    },
+    {
+      "name": "パンチ / ETH 0.5%",
+      "address": "0x0afc2d1932a27def3c06d665def8cf75487bff6bd3dee076c673c005a395429c",
+      "created_at": "2026-12-11T09:31:42Z",
+      "price_usd": "0.0000841367952470196",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "146.476",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x142967465338e0fb5b6ff8cdc2576914b677568305da4a5d9d01f9323046abb3"
+      "volume_24h_usd": "20122.9147121096",
+      "price_change_24h": "368.803",
+      "url": "https://www.geckoterminal.com/base/pools/0x0afc2d1932a27def3c06d665def8cf75487bff6bd3dee076c673c005a395429c"
     },
     {
-      "name": "USFF / WETH",
-      "address": "0x8567d94310ccb464ae98212d23f5de7178d11d73ba3ccb91d0e7d6c02b9035d3",
-      "created_at": "2026-12-10T18:52:26Z",
-      "price_usd": "0.0740254503899744",
-      "liquidity_usd": "110926286.9817",
-      "volume_24h_usd": "117469.0504",
-      "price_change_24h": "12634299.217",
-      "url": "https://www.geckoterminal.com/base/pools/0x8567d94310ccb464ae98212d23f5de7178d11d73ba3ccb91d0e7d6c02b9035d3"
+      "name": "SÉGUIN / ETH 0.5%",
+      "address": "0x14ea203448e2258080e7bb678c7d1d1f2bfe27518a953234e4bdcdbd4a9fc428",
+      "created_at": "2026-12-11T09:31:35Z",
+      "price_usd": "0.0000937902450700848",
+      "liquidity_usd": "23832.1642",
+      "volume_24h_usd": "22295.9035251864",
+      "price_change_24h": "267.901",
+      "url": "https://www.geckoterminal.com/base/pools/0x14ea203448e2258080e7bb678c7d1d1f2bfe27518a953234e4bdcdbd4a9fc428"
+    },
+    {
+      "name": "SÉGUIN / ETH",
+      "address": "0x6f8bd30ea397ea4b9d6badfbcb2de6cb6712ba577fed8424f338aee99d7bbcbb",
+      "created_at": "2026-12-11T09:31:32Z",
+      "price_usd": "0.0000000000146263743357947",
+      "liquidity_usd": "0.0286888462188766",
+      "volume_24h_usd": "0.01448011058",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x6f8bd30ea397ea4b9d6badfbcb2de6cb6712ba577fed8424f338aee99d7bbcbb"
+    },
+    {
+      "name": "BBNB / WETH",
+      "address": "0x0d37ddb6cbf16ea59300fa5fa239641c93c21f6f",
+      "created_at": "2026-12-11T09:30:36Z",
+      "price_usd": "0.000000261116446855467",
+      "liquidity_usd": "5196.24865235449",
+      "volume_24h_usd": "0.004326177244",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x0d37ddb6cbf16ea59300fa5fa239641c93c21f6f"
     }
   ]
 }
