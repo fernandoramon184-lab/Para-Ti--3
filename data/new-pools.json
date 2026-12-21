@@ -1,207 +1,207 @@
 {
-  "updated_at": "2026-12-21T02:06:00.401349+00:00",
+  "updated_at": "2026-12-21T08:55:05.871925+00:00",
   "network": "Base",
   "count": 20,
   "pools": [
     {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0x7fa3a5c1e912e3d84795ef86b404ec13b0417af1f7dda16c860ce7fa35d390bd",
-      "created_at": "2026-12-21T02:05:02Z",
-      "price_usd": "0.0000194876793954053",
-      "liquidity_usd": "9883.5182",
-      "volume_24h_usd": "3.1713783867",
-      "price_change_24h": "21.077",
-      "url": "https://www.geckoterminal.com/base/pools/0x7fa3a5c1e912e3d84795ef86b404ec13b0417af1f7dda16c860ce7fa35d390bd"
+      "name": "TRON (TRC20) / WETH",
+      "address": "0xa6549ef4d021198f62a4ccf1c4df58744a29436f",
+      "created_at": "2026-12-21T08:52:11Z",
+      "price_usd": "0.00000439119860735442",
+      "liquidity_usd": "60317.585",
+      "volume_24h_usd": "160.2039020833",
+      "price_change_24h": "0.703",
+      "url": "https://www.geckoterminal.com/base/pools/0xa6549ef4d021198f62a4ccf1c4df58744a29436f"
     },
     {
-      "name": "DAUGHTER / ETH",
-      "address": "0x746e71ee5c9e36e8fd468293d99bb8127c90efa3d30bf6dfe3e5cda8812cc3e3",
-      "created_at": "2026-12-21T02:05:00Z",
-      "price_usd": "0.0000000000153708917767416",
-      "liquidity_usd": "0.0150935552821939",
-      "volume_24h_usd": "0.01521718284",
+      "name": "LAPTOP / WETH",
+      "address": "0x3d5a5ea322302763f94d7f6d2c9bbfff313d1dcd",
+      "created_at": "2026-12-21T08:52:06Z",
+      "price_usd": "0.00000080838692301835",
+      "liquidity_usd": "8881.5592",
+      "volume_24h_usd": "161.7941997195",
+      "price_change_24h": "3.763",
+      "url": "https://www.geckoterminal.com/base/pools/0x3d5a5ea322302763f94d7f6d2c9bbfff313d1dcd"
+    },
+    {
+      "name": "MIRIN / ETH 0.01%",
+      "address": "0x3b0b7a13a18efa61ac985130185d3911f8fa8df1c2e0a408dce99dadaf0268ca",
+      "created_at": "2026-12-21T08:50:04Z",
+      "price_usd": "0.00000311819524712094",
+      "liquidity_usd": "3088.5059",
+      "volume_24h_usd": "51.02125",
+      "price_change_24h": "2.45",
+      "url": "https://www.geckoterminal.com/base/pools/0x3b0b7a13a18efa61ac985130185d3911f8fa8df1c2e0a408dce99dadaf0268ca"
+    },
+    {
+      "name": "MIRIN / ETH 0.5%",
+      "address": "0xc44d3da4fae0fc429f9a329b082598cfa2321458b9288d7f2d4421f3c4510dd3",
+      "created_at": "2026-12-21T08:46:54Z",
+      "price_usd": "0.0000202976953240686",
+      "liquidity_usd": "11035.8951",
+      "volume_24h_usd": "1467.1272553104",
+      "price_change_24h": "27.379",
+      "url": "https://www.geckoterminal.com/base/pools/0xc44d3da4fae0fc429f9a329b082598cfa2321458b9288d7f2d4421f3c4510dd3"
+    },
+    {
+      "name": "MIRIN / ETH",
+      "address": "0x7577e9c223ef1b9986045e6250d0729fef44dfedd49c7f524a4740501cae3cc9",
+      "created_at": "2026-12-21T08:46:51Z",
+      "price_usd": "0.0000000000152235077119011",
+      "liquidity_usd": "0.0149208585481693",
+      "volume_24h_usd": "0.01507127262",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x746e71ee5c9e36e8fd468293d99bb8127c90efa3d30bf6dfe3e5cda8812cc3e3"
+      "url": "https://www.geckoterminal.com/base/pools/0x7577e9c223ef1b9986045e6250d0729fef44dfedd49c7f524a4740501cae3cc9"
     },
     {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0xedd42316e2780d81441d09694905d0540f4ed3d307753404bc4ce0aeef0efcb1",
-      "created_at": "2026-12-21T02:04:18Z",
-      "price_usd": "0.0000228378596398598",
-      "liquidity_usd": null,
-      "volume_24h_usd": "1748.147636782",
-      "price_change_24h": "41.914",
-      "url": "https://www.geckoterminal.com/base/pools/0xedd42316e2780d81441d09694905d0540f4ed3d307753404bc4ce0aeef0efcb1"
+      "name": "HYDRA / ETH",
+      "address": "0x3838f5b631b6a91fabe034ea9d782857236bd45f7f92119e3d3bc194bb33cbb8",
+      "created_at": "2026-12-21T08:46:45Z",
+      "price_usd": "0.00000150460816733181",
+      "liquidity_usd": "1504.81",
+      "volume_24h_usd": "63556.0019403566",
+      "price_change_24h": "-39.723",
+      "url": "https://www.geckoterminal.com/base/pools/0x3838f5b631b6a91fabe034ea9d782857236bd45f7f92119e3d3bc194bb33cbb8"
     },
     {
-      "name": "DAUGHTER / ETH",
-      "address": "0x70b38190ca655163373c59c2e284095e2d9d98b5e25eed0cef553d89a9133e06",
-      "created_at": "2026-12-21T02:04:16Z",
-      "price_usd": "0.0000000000153786914832658",
-      "liquidity_usd": "0.01510111574",
-      "volume_24h_usd": "0.01522490455",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x70b38190ca655163373c59c2e284095e2d9d98b5e25eed0cef553d89a9133e06"
-    },
-    {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0x73691ebad4b5ac76c7cb7be0d725e94b537f1e422506073370df502a0d6b77eb",
-      "created_at": "2026-12-21T02:03:13Z",
-      "price_usd": "0.0000445773537549238",
-      "liquidity_usd": null,
-      "volume_24h_usd": "6118.5180119633",
-      "price_change_24h": "177.003",
-      "url": "https://www.geckoterminal.com/base/pools/0x73691ebad4b5ac76c7cb7be0d725e94b537f1e422506073370df502a0d6b77eb"
-    },
-    {
-      "name": "DAUGHTER / ETH",
-      "address": "0xe1c9a4425efceb980ef8afc36925421b8ca42ce5553b3d9305d4e5665fadc63b",
-      "created_at": "2026-12-21T02:03:10Z",
-      "price_usd": "0.0000000000153791979577155",
-      "liquidity_usd": "0.01510221001",
-      "volume_24h_usd": "0.01522540596",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xe1c9a4425efceb980ef8afc36925421b8ca42ce5553b3d9305d4e5665fadc63b"
-    },
-    {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0x7037133121927e43f057263502f3f31fd4355cbab015b921eb4f94ac47977fc4",
-      "created_at": "2026-12-21T02:02:25Z",
-      "price_usd": "0.000024377689156845",
-      "liquidity_usd": null,
-      "volume_24h_usd": "1182.8118570582",
-      "price_change_24h": "51.446",
-      "url": "https://www.geckoterminal.com/base/pools/0x7037133121927e43f057263502f3f31fd4355cbab015b921eb4f94ac47977fc4"
-    },
-    {
-      "name": "DAUGHTER / ETH",
-      "address": "0xe7bad04907cc43426a6bc8b6825f7fb920a4003dcd72fe3dcfeac84a481c609b",
-      "created_at": "2026-12-21T02:02:22Z",
-      "price_usd": "0.0000000000153780837139263",
-      "liquidity_usd": null,
-      "volume_24h_usd": "0.01522430286",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xe7bad04907cc43426a6bc8b6825f7fb920a4003dcd72fe3dcfeac84a481c609b"
-    },
-    {
-      "name": "SLOP / ETH 0.5%",
-      "address": "0x1195e3bb61f24087582a0755131b08c077fb21b8d65eb1ab3e872aa08e7f7002",
-      "created_at": "2026-12-21T02:01:46Z",
-      "price_usd": "0.0000160845614545905",
+      "name": "MIRIN / ETH 0.5%",
+      "address": "0xa8f8bccf1554d27663562bd9d90af7ba291fade74181da77ce905543951442fc",
+      "created_at": "2026-12-21T08:46:05Z",
+      "price_usd": "0.0000237148287391855",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "0.003032385329",
+      "volume_24h_usd": "1484.9994987164",
+      "price_change_24h": "48.653",
+      "url": "https://www.geckoterminal.com/base/pools/0xa8f8bccf1554d27663562bd9d90af7ba291fade74181da77ce905543951442fc"
+    },
+    {
+      "name": "MIRIN / ETH",
+      "address": "0xb1c2061aa72f51871a856a2347ecd3c7c0033d586cca33bef0fac456108267a3",
+      "created_at": "2026-12-21T08:46:03Z",
+      "price_usd": "0.0000000000152473120110334",
+      "liquidity_usd": "0.01492573305",
+      "volume_24h_usd": "0.01509483888",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x1195e3bb61f24087582a0755131b08c077fb21b8d65eb1ab3e872aa08e7f7002"
+      "url": "https://www.geckoterminal.com/base/pools/0xb1c2061aa72f51871a856a2347ecd3c7c0033d586cca33bef0fac456108267a3"
     },
     {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0x359e2ce0852423d82895c7feff339f6c9f063b8494a10a15b5dec4a055e2c4e6",
-      "created_at": "2026-12-21T02:01:44Z",
-      "price_usd": "0.000190272567114544",
-      "liquidity_usd": null,
-      "volume_24h_usd": "43958.2078499851",
-      "price_change_24h": "229.95",
-      "url": "https://www.geckoterminal.com/base/pools/0x359e2ce0852423d82895c7feff339f6c9f063b8494a10a15b5dec4a055e2c4e6"
+      "name": "VEXA / WETH 0.01%",
+      "address": "0xdbabe669d535946563d4ea2be7ba90a25deb9502",
+      "created_at": "2026-12-21T08:45:26Z",
+      "price_usd": "0.0000354285844065564",
+      "liquidity_usd": "82.6506",
+      "volume_24h_usd": "66.0770112117",
+      "price_change_24h": "61.885",
+      "url": "https://www.geckoterminal.com/base/pools/0xdbabe669d535946563d4ea2be7ba90a25deb9502"
     },
     {
-      "name": "SLOP / ETH",
-      "address": "0xac90b2c109ed72576741d3e246e9f7e924c37807e05fbfb5c5372a7208ffbba3",
-      "created_at": "2026-12-21T02:01:44Z",
-      "price_usd": "0.0000000000153847691766613",
-      "liquidity_usd": "0.01510907411",
-      "volume_24h_usd": "0.01523092147",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xac90b2c109ed72576741d3e246e9f7e924c37807e05fbfb5c5372a7208ffbba3"
-    },
-    {
-      "name": "DAUGHTER / ETH",
-      "address": "0x32f3e31253385c8d9cb0a4a9c6a8d54fb62e32e38577aa8308f3702375208215",
-      "created_at": "2026-12-21T02:01:42Z",
-      "price_usd": "0.0000000000153792992526054",
-      "liquidity_usd": "0.01510907411",
-      "volume_24h_usd": "0.01522550624",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x32f3e31253385c8d9cb0a4a9c6a8d54fb62e32e38577aa8308f3702375208215"
-    },
-    {
-      "name": "DeepSeek / ETH 0.3%",
-      "address": "0x35ffee703f98e96b17a835f3dbd99f5d313a632094ae24753e3c33f4725b6246",
-      "created_at": "2026-12-21T02:01:39Z",
-      "price_usd": "0.000613086884587104",
-      "liquidity_usd": "0.00302446383",
-      "volume_24h_usd": "0.003035083587",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x35ffee703f98e96b17a835f3dbd99f5d313a632094ae24753e3c33f4725b6246"
-    },
-    {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0xb4d034d37ca7ebd937e06f2daf4992d25db840cde3bfcb25ef4843f761b6e8f6",
-      "created_at": "2026-12-21T02:01:09Z",
-      "price_usd": "0.0000174180387666437",
-      "liquidity_usd": "0.000000000000582847443188933",
-      "volume_24h_usd": "228.49784527",
-      "price_change_24h": "8.231",
-      "url": "https://www.geckoterminal.com/base/pools/0xb4d034d37ca7ebd937e06f2daf4992d25db840cde3bfcb25ef4843f761b6e8f6"
-    },
-    {
-      "name": "QDA / ETH",
-      "address": "0x9e088275f2a591cd5c1ac291bd86deeeb302a980fd02b2d4b5a05dad33aaebb8",
-      "created_at": "2026-12-21T02:00:26Z",
-      "price_usd": "0.0000075163721127834",
-      "liquidity_usd": "7668.0298",
-      "volume_24h_usd": "90.1831498895",
-      "price_change_24h": "-2.095",
-      "url": "https://www.geckoterminal.com/base/pools/0x9e088275f2a591cd5c1ac291bd86deeeb302a980fd02b2d4b5a05dad33aaebb8"
-    },
-    {
-      "name": "DAUGHTER / ETH 0.5%",
-      "address": "0x0dc60befc11d6d76d2b4e2683b74f7379b750b60107b81c4185fe62f0e6f54ec",
-      "created_at": "2026-12-21T02:00:21Z",
-      "price_usd": "0.0000270335677270978",
+      "name": "MIRIN / ETH 0.5%",
+      "address": "0xce0398f03a18c18b92570849695753125998e3b2f9096b97875724b2e3de52cf",
+      "created_at": "2026-12-21T08:45:22Z",
+      "price_usd": "0.00001916336780265",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "1912.1880979969",
-      "price_change_24h": "67.979",
-      "url": "https://www.geckoterminal.com/base/pools/0x0dc60befc11d6d76d2b4e2683b74f7379b750b60107b81c4185fe62f0e6f54ec"
+      "volume_24h_usd": "501.6103295767",
+      "price_change_24h": "16.386",
+      "url": "https://www.geckoterminal.com/base/pools/0xce0398f03a18c18b92570849695753125998e3b2f9096b97875724b2e3de52cf"
     },
     {
-      "name": "DAUGHTER / ETH",
-      "address": "0x53ce9d8671ab19be196c736159e7db29c111d2729d2b9e44934a43e27e837c97",
-      "created_at": "2026-12-21T02:00:18Z",
-      "price_usd": "0.0000000000153868963693497",
-      "liquidity_usd": "0.01510230949",
-      "volume_24h_usd": "0.01523302739",
+      "name": "MIRIN / ETH",
+      "address": "0x5c3c254bdd06f224787404cd7b82f1e6e511b0e2c435032044692d3419ed3a77",
+      "created_at": "2026-12-21T08:45:19Z",
+      "price_usd": "0.0000000000152551117175576",
+      "liquidity_usd": "0.01492573305",
+      "volume_24h_usd": "0.01510256059",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x53ce9d8671ab19be196c736159e7db29c111d2729d2b9e44934a43e27e837c97"
+      "url": "https://www.geckoterminal.com/base/pools/0x5c3c254bdd06f224787404cd7b82f1e6e511b0e2c435032044692d3419ed3a77"
     },
     {
-      "name": "SWST / ETH",
-      "address": "0x720b18fcc6dd958a33e6b8c3e964f53060b1d29bd9a6d4d84b3286feaed0b726",
-      "created_at": "2026-12-21T02:00:02Z",
-      "price_usd": "0.00000367829005882386",
-      "liquidity_usd": "3674.00402348258",
-      "volume_24h_usd": "0.459115239",
+      "name": "MIRIN / ETH 0.5%",
+      "address": "0x9a24e449f7dca4be602f016623059fe94623845dbed09d1de884c73b7c6461bf",
+      "created_at": "2026-12-21T08:44:34Z",
+      "price_usd": "0.0000258962029309437",
+      "liquidity_usd": "0.0",
+      "volume_24h_usd": "2210.1072891762",
+      "price_change_24h": "62.111",
+      "url": "https://www.geckoterminal.com/base/pools/0x9a24e449f7dca4be602f016623059fe94623845dbed09d1de884c73b7c6461bf"
+    },
+    {
+      "name": "MIRIN / ETH",
+      "address": "0xaf569fffe1c3a11ce8ead3e0c659af8ed5dbfbf384e08773bb7abd934d1b20a3",
+      "created_at": "2026-12-21T08:44:31Z",
+      "price_usd": "0.0000000000152551117175576",
+      "liquidity_usd": "0.01492573305",
+      "volume_24h_usd": "0.01510256059",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x720b18fcc6dd958a33e6b8c3e964f53060b1d29bd9a6d4d84b3286feaed0b726"
+      "url": "https://www.geckoterminal.com/base/pools/0xaf569fffe1c3a11ce8ead3e0c659af8ed5dbfbf384e08773bb7abd934d1b20a3"
     },
     {
       "name": "BOOTR / WETH",
-      "address": "0x494f2c5ff221572a84e968a66fd904c8c049175e",
-      "created_at": "2026-12-21T01:59:54Z",
-      "price_usd": "0.0000121510774733409",
-      "liquidity_usd": "129723.366",
-      "volume_24h_usd": "4333.6250036861",
-      "price_change_24h": "13.966",
-      "url": "https://www.geckoterminal.com/base/pools/0x494f2c5ff221572a84e968a66fd904c8c049175e"
+      "address": "0x25fb8be2e05371ee497f9b3a7d4da5697d39ac97",
+      "created_at": "2026-12-21T08:44:15Z",
+      "price_usd": "0.00000828748573781605",
+      "liquidity_usd": "136420.5095",
+      "volume_24h_usd": "8317.0434325",
+      "price_change_24h": "28.389",
+      "url": "https://www.geckoterminal.com/base/pools/0x25fb8be2e05371ee497f9b3a7d4da5697d39ac97"
     },
     {
-      "name": "n1 / USDC",
-      "address": "0x453283cb8a9315798edf565303de8129fefd224e61b933aa77da18638dc8f201",
-      "created_at": "2026-12-21T01:59:38Z",
-      "price_usd": "0.00124405093550796",
-      "liquidity_usd": "74610619.5258",
-      "volume_24h_usd": "0.3322859923",
+      "name": "MIRIN / ETH 0.5%",
+      "address": "0x80fac809b6d43c066caabdbcdb39522f1685db4d6685c84ee0940ca72c82b1a5",
+      "created_at": "2026-12-21T08:43:44Z",
+      "price_usd": "0.0000246386566516909",
+      "liquidity_usd": "12434.8494",
+      "volume_24h_usd": "2073.003858911",
+      "price_change_24h": "54.351",
+      "url": "https://www.geckoterminal.com/base/pools/0x80fac809b6d43c066caabdbcdb39522f1685db4d6685c84ee0940ca72c82b1a5"
+    },
+    {
+      "name": "MIRIN / ETH",
+      "address": "0x55e0bdf2d8d2dae14e207e648255068a1977d7007f4fa936d1065e131b4c2ae3",
+      "created_at": "2026-12-21T08:43:42Z",
+      "price_usd": "0.957206992133075",
+      "liquidity_usd": "1.9505",
+      "volume_24h_usd": "0.9723083493",
+      "price_change_24h": "6275163937743.524",
+      "url": "https://www.geckoterminal.com/base/pools/0x55e0bdf2d8d2dae14e207e648255068a1977d7007f4fa936d1065e131b4c2ae3"
+    },
+    {
+      "name": "HYDRA / ETH 81%",
+      "address": "0xeb1c57a5ab79f8eee6421d405168e22e08fffc14ab01ecdd78a0e4e583eda2e3",
+      "created_at": "2026-12-21T08:42:25Z",
+      "price_usd": "0.00000947189419431259",
+      "liquidity_usd": "0.15",
+      "volume_24h_usd": "0.01911642371",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x453283cb8a9315798edf565303de8129fefd224e61b933aa77da18638dc8f201"
+      "url": "https://www.geckoterminal.com/base/pools/0xeb1c57a5ab79f8eee6421d405168e22e08fffc14ab01ecdd78a0e4e583eda2e3"
+    },
+    {
+      "name": "BIDEN / WETH",
+      "address": "0xe7851664ebbf953a3462c6e92d758f08bf5a6534",
+      "created_at": "2026-12-21T08:41:55Z",
+      "price_usd": "0.0000246404637420135",
+      "liquidity_usd": "198831.8755",
+      "volume_24h_usd": "23794.5039245",
+      "price_change_24h": "77.634",
+      "url": "https://www.geckoterminal.com/base/pools/0xe7851664ebbf953a3462c6e92d758f08bf5a6534"
+    },
+    {
+      "name": "USDJPY / WETH",
+      "address": "0xaae98000f3fca2a235a638fd8a07dfd33e95ed0c",
+      "created_at": "2026-12-21T08:39:12Z",
+      "price_usd": "0.0000695501839697735",
+      "liquidity_usd": "10248.9683",
+      "volume_24h_usd": "1695.7342156825",
+      "price_change_24h": "83.023",
+      "url": "https://www.geckoterminal.com/base/pools/0xaae98000f3fca2a235a638fd8a07dfd33e95ed0c"
+    },
+    {
+      "name": "EVAA / ETH 0.01%",
+      "address": "0x19ab161d23c9eb45de90d7b9e1d27fcd8696424ab10e41227b9e6ffbbfcd597d",
+      "created_at": "2026-12-21T08:37:05Z",
+      "price_usd": "0.00000326462070831561",
+      "liquidity_usd": "3258.7717",
+      "volume_24h_usd": "462.5102493286",
+      "price_change_24h": "7.851",
+      "url": "https://www.geckoterminal.com/base/pools/0x19ab161d23c9eb45de90d7b9e1d27fcd8696424ab10e41227b9e6ffbbfcd597d"
     }
   ]
 }
