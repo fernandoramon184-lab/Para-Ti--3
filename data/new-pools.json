@@ -1,207 +1,207 @@
 {
-  "updated_at": "2026-12-20T22:52:11.841135+00:00",
+  "updated_at": "2026-12-21T02:06:00.401349+00:00",
   "network": "Base",
   "count": 20,
   "pools": [
     {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0x26b6e0873c7f0e4b28917a4d086fdffa4ff0b14f224cc616c9f12009cd744856",
-      "created_at": "2026-12-20T22:51:23Z",
-      "price_usd": "0.0000703351967167332",
-      "liquidity_usd": "25376.3145228049",
-      "volume_24h_usd": "0.05176757261",
-      "price_change_24h": "0.016",
-      "url": "https://www.geckoterminal.com/base/pools/0x26b6e0873c7f0e4b28917a4d086fdffa4ff0b14f224cc616c9f12009cd744856"
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0x7fa3a5c1e912e3d84795ef86b404ec13b0417af1f7dda16c860ce7fa35d390bd",
+      "created_at": "2026-12-21T02:05:02Z",
+      "price_usd": "0.0000194876793954053",
+      "liquidity_usd": "9883.5182",
+      "volume_24h_usd": "3.1713783867",
+      "price_change_24h": "21.077",
+      "url": "https://www.geckoterminal.com/base/pools/0x7fa3a5c1e912e3d84795ef86b404ec13b0417af1f7dda16c860ce7fa35d390bd"
     },
     {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0xfdde7bc54d0dbd26555f7de09eea74893afeaaaa8f75bf5957f2514f65893596",
-      "created_at": "2026-12-20T22:51:20Z",
-      "price_usd": "0.0000182686697901715",
-      "liquidity_usd": "0.000859183071727422",
-      "volume_24h_usd": "0.04797899351",
+      "name": "DAUGHTER / ETH",
+      "address": "0x746e71ee5c9e36e8fd468293d99bb8127c90efa3d30bf6dfe3e5cda8812cc3e3",
+      "created_at": "2026-12-21T02:05:00Z",
+      "price_usd": "0.0000000000153708917767416",
+      "liquidity_usd": "0.0150935552821939",
+      "volume_24h_usd": "0.01521718284",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xfdde7bc54d0dbd26555f7de09eea74893afeaaaa8f75bf5957f2514f65893596"
+      "url": "https://www.geckoterminal.com/base/pools/0x746e71ee5c9e36e8fd468293d99bb8127c90efa3d30bf6dfe3e5cda8812cc3e3"
     },
     {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0x208f5116c58aaea05d9fd4f033d79cc17f1d6b1880195cd95cc0adab121e38e0",
-      "created_at": "2026-12-20T22:50:09Z",
-      "price_usd": "0.0000415210848914163",
-      "liquidity_usd": "0.0",
-      "volume_24h_usd": "4334.2412996309",
-      "price_change_24h": "153.69",
-      "url": "https://www.geckoterminal.com/base/pools/0x208f5116c58aaea05d9fd4f033d79cc17f1d6b1880195cd95cc0adab121e38e0"
-    },
-    {
-      "name": "ENERGY / ETH 0.01%",
-      "address": "0x430f8a6ce092d8390944bb29867b43c4c8f58a86261c064534637ff8627c83fe",
-      "created_at": "2026-12-20T22:50:07Z",
-      "price_usd": "0.0000165242400473502",
-      "liquidity_usd": "14816.696",
-      "volume_24h_usd": "3386.3598516064",
-      "price_change_24h": "141.246",
-      "url": "https://www.geckoterminal.com/base/pools/0x430f8a6ce092d8390944bb29867b43c4c8f58a86261c064534637ff8627c83fe"
-    },
-    {
-      "name": "InkLaunch / ETH",
-      "address": "0x6bf3ec930e43a5d529388ef57e289c12530c2e2fa77b7cb9c3bd11cfefe150cb",
-      "created_at": "2026-12-20T22:50:07Z",
-      "price_usd": "0.0000000000154159680027581",
-      "liquidity_usd": "0.01514200189",
-      "volume_24h_usd": "0.01526180831",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x6bf3ec930e43a5d529388ef57e289c12530c2e2fa77b7cb9c3bd11cfefe150cb"
-    },
-    {
-      "name": "TOKENX / WETH",
-      "address": "0x3d2b478b178221f396d50cecab4831244532488d",
-      "created_at": "2026-12-20T22:49:00Z",
-      "price_usd": "0.0000104430615322322",
-      "liquidity_usd": "17950.0838",
-      "volume_24h_usd": "1216.902",
-      "price_change_24h": "29.39",
-      "url": "https://www.geckoterminal.com/base/pools/0x3d2b478b178221f396d50cecab4831244532488d"
-    },
-    {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0xf8be4ee089784b8e3267598068ca990fded349a679270395f23d96afee32ed27",
-      "created_at": "2026-12-20T22:48:47Z",
-      "price_usd": "0.0000494566257762788",
-      "liquidity_usd": "0.0",
-      "volume_24h_usd": "10641.3745475766",
-      "price_change_24h": "214.508",
-      "url": "https://www.geckoterminal.com/base/pools/0xf8be4ee089784b8e3267598068ca990fded349a679270395f23d96afee32ed27"
-    },
-    {
-      "name": "InkLaunch / ETH",
-      "address": "0x3214c66d2380db6e958a79afaf49c8f6406df539af4045be0721006872e1acae",
-      "created_at": "2026-12-20T22:48:45Z",
-      "price_usd": "0.0000000000154187029647861",
-      "liquidity_usd": "0.0151423998077734",
-      "volume_24h_usd": "0.01526451592",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x3214c66d2380db6e958a79afaf49c8f6406df539af4045be0721006872e1acae"
-    },
-    {
-      "name": "GRANT / ETH 0.01%",
-      "address": "0x9667e3452b669c7208cd841f6e3bf8bbd2cbc7ad9f4e6ba50c8cb1a00df14e7f",
-      "created_at": "2026-12-20T22:48:14Z",
-      "price_usd": "0.00000313646312688436",
-      "liquidity_usd": "3090.208",
-      "volume_24h_usd": "42.60476",
-      "price_change_24h": "2.1",
-      "url": "https://www.geckoterminal.com/base/pools/0x9667e3452b669c7208cd841f6e3bf8bbd2cbc7ad9f4e6ba50c8cb1a00df14e7f"
-    },
-    {
-      "name": "InkLaunch / ETH",
-      "address": "0x6b1f95a9767adc1980a765229dd01a2059cb46b45c77f11426822500edece4bf",
-      "created_at": "2026-12-20T22:48:07Z",
-      "price_usd": "0.0000000000154159680027581",
-      "liquidity_usd": "0.0151469758733064",
-      "volume_24h_usd": "0.01526180831",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x6b1f95a9767adc1980a765229dd01a2059cb46b45c77f11426822500edece4bf"
-    },
-    {
-      "name": "ETHCH / ETH 0.5%",
-      "address": "0x0850b89821f7c328625f5ee1ec40ddb87a7bc60dcc1afb96ff4de52ec81bc3d4",
-      "created_at": "2026-12-20T22:47:32Z",
-      "price_usd": "0.0000170221960911377",
-      "liquidity_usd": "0.0",
-      "volume_24h_usd": "153.0537483968",
-      "price_change_24h": "0.056",
-      "url": "https://www.geckoterminal.com/base/pools/0x0850b89821f7c328625f5ee1ec40ddb87a7bc60dcc1afb96ff4de52ec81bc3d4"
-    },
-    {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0x5c9585e5194feae15662707bcdd8934b6815ca0864340637e6103d90d823d0d5",
-      "created_at": "2026-12-20T22:47:30Z",
-      "price_usd": "0.000183240151141257",
-      "liquidity_usd": "0.0",
-      "volume_24h_usd": "45052.3194853905",
-      "price_change_24h": "218.802",
-      "url": "https://www.geckoterminal.com/base/pools/0x5c9585e5194feae15662707bcdd8934b6815ca0864340637e6103d90d823d0d5"
-    },
-    {
-      "name": "ETHCH / ETH",
-      "address": "0x198fec0a5c9905f6b269b3b07e1ff5501e5970f51a07f6ba61b7baa785059dea",
-      "created_at": "2026-12-20T22:47:29Z",
-      "price_usd": "0.0000000000154657037937112",
-      "liquidity_usd": "0.015191841211466",
-      "volume_24h_usd": "0.01531104674",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x198fec0a5c9905f6b269b3b07e1ff5501e5970f51a07f6ba61b7baa785059dea"
-    },
-    {
-      "name": "InkLaunch / ETH",
-      "address": "0xe6f254ccfb259bd2a834d704f4526ab071be44d794a34331800f0077eb9255c1",
-      "created_at": "2026-12-20T22:47:28Z",
-      "price_usd": "0.0000000000154690465250787",
-      "liquidity_usd": "0.0000305751615234208",
-      "volume_24h_usd": "0.01531435604",
-      "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xe6f254ccfb259bd2a834d704f4526ab071be44d794a34331800f0077eb9255c1"
-    },
-    {
-      "name": "HAT / ETH",
-      "address": "0x5aa413eac49eb0f6557ddbc06663e032e6802b2ece3b86ddb5567c5ee9cd698e",
-      "created_at": "2026-12-20T22:46:55Z",
-      "price_usd": "0.00000393431436172168",
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0xedd42316e2780d81441d09694905d0540f4ed3d307753404bc4ce0aeef0efcb1",
+      "created_at": "2026-12-21T02:04:18Z",
+      "price_usd": "0.0000228378596398598",
       "liquidity_usd": null,
-      "volume_24h_usd": "9.069192",
+      "volume_24h_usd": "1748.147636782",
+      "price_change_24h": "41.914",
+      "url": "https://www.geckoterminal.com/base/pools/0xedd42316e2780d81441d09694905d0540f4ed3d307753404bc4ce0aeef0efcb1"
+    },
+    {
+      "name": "DAUGHTER / ETH",
+      "address": "0x70b38190ca655163373c59c2e284095e2d9d98b5e25eed0cef553d89a9133e06",
+      "created_at": "2026-12-21T02:04:16Z",
+      "price_usd": "0.0000000000153786914832658",
+      "liquidity_usd": "0.01510111574",
+      "volume_24h_usd": "0.01522490455",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0x5aa413eac49eb0f6557ddbc06663e032e6802b2ece3b86ddb5567c5ee9cd698e"
+      "url": "https://www.geckoterminal.com/base/pools/0x70b38190ca655163373c59c2e284095e2d9d98b5e25eed0cef553d89a9133e06"
     },
     {
-      "name": "ANTHROPIC / WETH",
-      "address": "0xbe73159e395851f1b4e0e61c3905a9e4fab8639a",
-      "created_at": "2026-12-20T22:45:48Z",
-      "price_usd": "0.00000153229557356241",
-      "liquidity_usd": "15531.0931",
-      "volume_24h_usd": "686.4321156064",
-      "price_change_24h": "22.069",
-      "url": "https://www.geckoterminal.com/base/pools/0xbe73159e395851f1b4e0e61c3905a9e4fab8639a"
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0x73691ebad4b5ac76c7cb7be0d725e94b537f1e422506073370df502a0d6b77eb",
+      "created_at": "2026-12-21T02:03:13Z",
+      "price_usd": "0.0000445773537549238",
+      "liquidity_usd": null,
+      "volume_24h_usd": "6118.5180119633",
+      "price_change_24h": "177.003",
+      "url": "https://www.geckoterminal.com/base/pools/0x73691ebad4b5ac76c7cb7be0d725e94b537f1e422506073370df502a0d6b77eb"
     },
     {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0x9976773924171d95751fcfa47b8586e282e1bce48f09cf0f35b1215b9488ab48",
-      "created_at": "2026-12-20T22:44:25Z",
-      "price_usd": "0.00013202986469062",
+      "name": "DAUGHTER / ETH",
+      "address": "0xe1c9a4425efceb980ef8afc36925421b8ca42ce5553b3d9305d4e5665fadc63b",
+      "created_at": "2026-12-21T02:03:10Z",
+      "price_usd": "0.0000000000153791979577155",
+      "liquidity_usd": "0.01510221001",
+      "volume_24h_usd": "0.01522540596",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0xe1c9a4425efceb980ef8afc36925421b8ca42ce5553b3d9305d4e5665fadc63b"
+    },
+    {
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0x7037133121927e43f057263502f3f31fd4355cbab015b921eb4f94ac47977fc4",
+      "created_at": "2026-12-21T02:02:25Z",
+      "price_usd": "0.000024377689156845",
+      "liquidity_usd": null,
+      "volume_24h_usd": "1182.8118570582",
+      "price_change_24h": "51.446",
+      "url": "https://www.geckoterminal.com/base/pools/0x7037133121927e43f057263502f3f31fd4355cbab015b921eb4f94ac47977fc4"
+    },
+    {
+      "name": "DAUGHTER / ETH",
+      "address": "0xe7bad04907cc43426a6bc8b6825f7fb920a4003dcd72fe3dcfeac84a481c609b",
+      "created_at": "2026-12-21T02:02:22Z",
+      "price_usd": "0.0000000000153780837139263",
+      "liquidity_usd": null,
+      "volume_24h_usd": "0.01522430286",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0xe7bad04907cc43426a6bc8b6825f7fb920a4003dcd72fe3dcfeac84a481c609b"
+    },
+    {
+      "name": "SLOP / ETH 0.5%",
+      "address": "0x1195e3bb61f24087582a0755131b08c077fb21b8d65eb1ab3e872aa08e7f7002",
+      "created_at": "2026-12-21T02:01:46Z",
+      "price_usd": "0.0000160845614545905",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "28437.4675247741",
-      "price_change_24h": "715.325",
-      "url": "https://www.geckoterminal.com/base/pools/0x9976773924171d95751fcfa47b8586e282e1bce48f09cf0f35b1215b9488ab48"
-    },
-    {
-      "name": "InkLaunch / ETH",
-      "address": "0xddb0770d590c4e4f721f0aabdfda2d73c797c0c3a339b9888c177173369e9ceb",
-      "created_at": "2026-12-20T22:44:22Z",
-      "price_usd": "0.0000000000154702620637578",
-      "liquidity_usd": "1.8275",
-      "volume_24h_usd": "0.01531555943",
+      "volume_24h_usd": "0.003032385329",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xddb0770d590c4e4f721f0aabdfda2d73c797c0c3a339b9888c177173369e9ceb"
+      "url": "https://www.geckoterminal.com/base/pools/0x1195e3bb61f24087582a0755131b08c077fb21b8d65eb1ab3e872aa08e7f7002"
     },
     {
-      "name": "InkLaunch / ETH 0.5%",
-      "address": "0x50f520954a0d994491fd43b590e3be4d44dd5d4d72f9f5db2fff2a89ec58504b",
-      "created_at": "2026-12-20T22:43:53Z",
-      "price_usd": "0.000190299115030706",
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0x359e2ce0852423d82895c7feff339f6c9f063b8494a10a15b5dec4a055e2c4e6",
+      "created_at": "2026-12-21T02:01:44Z",
+      "price_usd": "0.000190272567114544",
+      "liquidity_usd": null,
+      "volume_24h_usd": "43958.2078499851",
+      "price_change_24h": "229.95",
+      "url": "https://www.geckoterminal.com/base/pools/0x359e2ce0852423d82895c7feff339f6c9f063b8494a10a15b5dec4a055e2c4e6"
+    },
+    {
+      "name": "SLOP / ETH",
+      "address": "0xac90b2c109ed72576741d3e246e9f7e924c37807e05fbfb5c5372a7208ffbba3",
+      "created_at": "2026-12-21T02:01:44Z",
+      "price_usd": "0.0000000000153847691766613",
+      "liquidity_usd": "0.01510907411",
+      "volume_24h_usd": "0.01523092147",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0xac90b2c109ed72576741d3e246e9f7e924c37807e05fbfb5c5372a7208ffbba3"
+    },
+    {
+      "name": "DAUGHTER / ETH",
+      "address": "0x32f3e31253385c8d9cb0a4a9c6a8d54fb62e32e38577aa8308f3702375208215",
+      "created_at": "2026-12-21T02:01:42Z",
+      "price_usd": "0.0000000000153792992526054",
+      "liquidity_usd": "0.01510907411",
+      "volume_24h_usd": "0.01522550624",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x32f3e31253385c8d9cb0a4a9c6a8d54fb62e32e38577aa8308f3702375208215"
+    },
+    {
+      "name": "DeepSeek / ETH 0.3%",
+      "address": "0x35ffee703f98e96b17a835f3dbd99f5d313a632094ae24753e3c33f4725b6246",
+      "created_at": "2026-12-21T02:01:39Z",
+      "price_usd": "0.000613086884587104",
+      "liquidity_usd": "0.00302446383",
+      "volume_24h_usd": "0.003035083587",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x35ffee703f98e96b17a835f3dbd99f5d313a632094ae24753e3c33f4725b6246"
+    },
+    {
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0xb4d034d37ca7ebd937e06f2daf4992d25db840cde3bfcb25ef4843f761b6e8f6",
+      "created_at": "2026-12-21T02:01:09Z",
+      "price_usd": "0.0000174180387666437",
+      "liquidity_usd": "0.000000000000582847443188933",
+      "volume_24h_usd": "228.49784527",
+      "price_change_24h": "8.231",
+      "url": "https://www.geckoterminal.com/base/pools/0xb4d034d37ca7ebd937e06f2daf4992d25db840cde3bfcb25ef4843f761b6e8f6"
+    },
+    {
+      "name": "QDA / ETH",
+      "address": "0x9e088275f2a591cd5c1ac291bd86deeeb302a980fd02b2d4b5a05dad33aaebb8",
+      "created_at": "2026-12-21T02:00:26Z",
+      "price_usd": "0.0000075163721127834",
+      "liquidity_usd": "7668.0298",
+      "volume_24h_usd": "90.1831498895",
+      "price_change_24h": "-2.095",
+      "url": "https://www.geckoterminal.com/base/pools/0x9e088275f2a591cd5c1ac291bd86deeeb302a980fd02b2d4b5a05dad33aaebb8"
+    },
+    {
+      "name": "DAUGHTER / ETH 0.5%",
+      "address": "0x0dc60befc11d6d76d2b4e2683b74f7379b750b60107b81c4185fe62f0e6f54ec",
+      "created_at": "2026-12-21T02:00:21Z",
+      "price_usd": "0.0000270335677270978",
       "liquidity_usd": "0.0",
-      "volume_24h_usd": "53102.2989865859",
-      "price_change_24h": "230.454",
-      "url": "https://www.geckoterminal.com/base/pools/0x50f520954a0d994491fd43b590e3be4d44dd5d4d72f9f5db2fff2a89ec58504b"
+      "volume_24h_usd": "1912.1880979969",
+      "price_change_24h": "67.979",
+      "url": "https://www.geckoterminal.com/base/pools/0x0dc60befc11d6d76d2b4e2683b74f7379b750b60107b81c4185fe62f0e6f54ec"
     },
     {
-      "name": "InkLaunch / ETH",
-      "address": "0xafc141ff466a01b99788078547d1a6b1be31952be8ac1abd54a7f17259915868",
-      "created_at": "2026-12-20T22:43:51Z",
-      "price_usd": "0.0000000000154642856652523",
-      "liquidity_usd": "0.01512996485",
-      "volume_24h_usd": "0.01530964279",
+      "name": "DAUGHTER / ETH",
+      "address": "0x53ce9d8671ab19be196c736159e7db29c111d2729d2b9e44934a43e27e837c97",
+      "created_at": "2026-12-21T02:00:18Z",
+      "price_usd": "0.0000000000153868963693497",
+      "liquidity_usd": "0.01510230949",
+      "volume_24h_usd": "0.01523302739",
       "price_change_24h": "0",
-      "url": "https://www.geckoterminal.com/base/pools/0xafc141ff466a01b99788078547d1a6b1be31952be8ac1abd54a7f17259915868"
+      "url": "https://www.geckoterminal.com/base/pools/0x53ce9d8671ab19be196c736159e7db29c111d2729d2b9e44934a43e27e837c97"
+    },
+    {
+      "name": "SWST / ETH",
+      "address": "0x720b18fcc6dd958a33e6b8c3e964f53060b1d29bd9a6d4d84b3286feaed0b726",
+      "created_at": "2026-12-21T02:00:02Z",
+      "price_usd": "0.00000367829005882386",
+      "liquidity_usd": "3674.00402348258",
+      "volume_24h_usd": "0.459115239",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x720b18fcc6dd958a33e6b8c3e964f53060b1d29bd9a6d4d84b3286feaed0b726"
+    },
+    {
+      "name": "BOOTR / WETH",
+      "address": "0x494f2c5ff221572a84e968a66fd904c8c049175e",
+      "created_at": "2026-12-21T01:59:54Z",
+      "price_usd": "0.0000121510774733409",
+      "liquidity_usd": "129723.366",
+      "volume_24h_usd": "4333.6250036861",
+      "price_change_24h": "13.966",
+      "url": "https://www.geckoterminal.com/base/pools/0x494f2c5ff221572a84e968a66fd904c8c049175e"
+    },
+    {
+      "name": "n1 / USDC",
+      "address": "0x453283cb8a9315798edf565303de8129fefd224e61b933aa77da18638dc8f201",
+      "created_at": "2026-12-21T01:59:38Z",
+      "price_usd": "0.00124405093550796",
+      "liquidity_usd": "74610619.5258",
+      "volume_24h_usd": "0.3322859923",
+      "price_change_24h": "0",
+      "url": "https://www.geckoterminal.com/base/pools/0x453283cb8a9315798edf565303de8129fefd224e61b933aa77da18638dc8f201"
     }
   ]
 }
